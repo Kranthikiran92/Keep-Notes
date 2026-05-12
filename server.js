@@ -5,7 +5,9 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const app = express();
-app.use(cors());
+app.use(cors({
+  origin: "https://keep-notes-eight-ruddy.vercel.app"
+}));
 app.use(express.json());
 
 // MongoDB Connection
